@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Data Science @ UC San Diego</b> · ML, data engineering &amp; honest evaluation<br/>
-  <sub>I build models, then try hard to break them before anyone else does.</sub>
+  <sub>I build models.</sub>
 </p>
 
 <p align="center">
